@@ -93,7 +93,10 @@ def main(argv=None):
             base_url=config.get("LECTURE_LLM_BASE_URL"),
             api_key=config.get("LECTURE_LLM_API_KEY"),
         )
-        print(f"[4/4] asking {llm_provider}:{client.model} for the summary and questions")
+        where = ""
+        if config.get("LECTURE_LLM_BASE_URL"):
+            where = f" at {client.base_url}"
+        print(f"[4/4] asking {llm_provider}:{client.model}{where} for the summary and questions")
         pieces = notes.split_text(transcript, args.max_chars)
         if len(pieces) == 1:
             answer = client.chat_json(
