@@ -25,7 +25,7 @@ def parse_args(argv=None):
     parser.add_argument("--lang", default="ar", help="spoken language (default: ar)")
     parser.add_argument("--questions", type=int, default=20, help="how many review questions")
     parser.add_argument(
-        "--chunk-seconds", type=int, default=900, help="split the audio every N seconds (default 900)"
+        "--chunk-seconds", type=int, default=600, help="split the audio every N seconds (default 600)"
     )
     parser.add_argument(
         "--max-chars", type=int, default=18000, help="max transcript characters per model call"

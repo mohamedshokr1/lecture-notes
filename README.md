@@ -58,7 +58,7 @@ python3 -m lecturenotes --transcript lecture.txt -o out
 | `--model` | provider default | model name for the summary step |
 | `--questions` | `20` | how many review questions |
 | `--lang` | `ar` | spoken language |
-| `--chunk-seconds` | `900` | cut the audio every N seconds |
+| `--chunk-seconds` | `600` | cut the audio every N seconds |
 | `--max-chars` | `18000` | max transcript characters per model call |
 
 ## Keys
@@ -221,7 +221,7 @@ python3 -m lecturenotes --transcript lecture.txt -o out
 | `--model` | حسب المزوّد | اسم الموديل لخطوة الملخص |
 | `--questions` | `20` | عدد أسئلة المراجعة |
 | `--lang` | `ar` | لغة الكلام |
-| `--chunk-seconds` | `900` | يقسم الصوت كل كام ثانية |
+| `--chunk-seconds` | `600` | يقسم الصوت كل كام ثانية |
 | `--max-chars` | `18000` | أقصى حروف في النص لكل نداء للموديل |
 
 ### المفاتيح
